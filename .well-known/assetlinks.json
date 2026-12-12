@@ -5,4 +5,12 @@
     "package_name": "io.github.berkbatuu.uzayavcisi",
     "sha256_cert_fingerprints": ["83:9A:5A:23:38:EE:99:E2:F4:1C:17:03:FA:96:F1:C3:67:FA:68:2F:BA:44:06:B5:EB:50:B5:10:75:BC:B8:21"]
   }
+},
+{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.elpiogames.kiziltoz",
+    "sha256_cert_fingerprints": ["8D:AF:5A:EB:94:A9:05:80:84:59:12:34:B9:3C:18:53:9B:A9:FC:09:CC:6D:82:21:69:E6:6C:8E:B7:2D:C7:1D"]
+  }
 }]
